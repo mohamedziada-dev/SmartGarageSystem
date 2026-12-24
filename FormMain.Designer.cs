@@ -1,0 +1,154 @@
+﻿namespace SmartGarageSystem
+{
+    partial class FormMain
+    {
+        private System.ComponentModel.IContainer components = null;
+
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        private void InitializeComponent()
+        {
+            this.lblWelcome = new System.Windows.Forms.Label();
+            this.lblSubTitle = new System.Windows.Forms.Label();
+            this.btnOpenSpots = new System.Windows.Forms.Button();
+            this.btnOpenCalc = new System.Windows.Forms.Button();
+            this.btnRed = new System.Windows.Forms.Button();
+            this.btnGreen = new System.Windows.Forms.Button();
+            this.btnBlue = new System.Windows.Forms.Button();
+            this.btnReset = new System.Windows.Forms.Button();
+            this.btnExitApp = new System.Windows.Forms.Button();
+            this.menuStrip1 = new System.Windows.Forms.MenuStrip();
+            this.mnuGarage = new System.Windows.Forms.ToolStripMenuItem();
+            this.mnuSpots = new System.Windows.Forms.ToolStripMenuItem();
+            this.mnuCalc = new System.Windows.Forms.ToolStripMenuItem();
+            this.mnuLogout = new System.Windows.Forms.ToolStripMenuItem();
+            this.mnuExit = new System.Windows.Forms.ToolStripMenuItem();
+            this.mnuHelp = new System.Windows.Forms.ToolStripMenuItem();
+            this.mnuAbout = new System.Windows.Forms.ToolStripMenuItem();
+            this.statusStrip1 = new System.Windows.Forms.StatusStrip();
+            this.lblStatus = new System.Windows.Forms.ToolStripStatusLabel();
+            this.SuspendLayout();
+            this.lblWelcome.AutoSize = true;
+            this.lblWelcome.Text = "Welcome";
+            this.lblWelcome.Font = new System.Drawing.Font("Segoe UI", 15F, System.Drawing.FontStyle.Bold);
+            this.lblWelcome.ForeColor = System.Drawing.Color.DarkBlue;
+            this.lblWelcome.Name = "lblWelcome";
+            this.lblWelcome.Location = new System.Drawing.Point(30, 40);
+            this.lblSubTitle.AutoSize = true;
+            this.lblSubTitle.Text = "Select a service from below or from the top menu:";
+            this.lblSubTitle.Name = "lblSubTitle";
+            this.lblSubTitle.Location = new System.Drawing.Point(30, 80);
+            this.btnOpenSpots.Text = "Manage Parking Spots";
+            this.btnOpenSpots.Name = "btnOpenSpots";
+            this.btnOpenSpots.Location = new System.Drawing.Point(30, 115);
+            this.btnOpenSpots.Size = new System.Drawing.Size(200, 55);
+            this.btnOpenSpots.Click += new System.EventHandler(this.btnOpenSpots_Click);
+            this.btnOpenCalc.Text = "Subscription Calculator";
+            this.btnOpenCalc.Name = "btnOpenCalc";
+            this.btnOpenCalc.Location = new System.Drawing.Point(260, 115);
+            this.btnOpenCalc.Size = new System.Drawing.Size(200, 55);
+            this.btnOpenCalc.Click += new System.EventHandler(this.btnOpenCalc_Click);
+            this.btnRed.Text = "Red";
+            this.btnRed.Name = "btnRed";
+            this.btnRed.Location = new System.Drawing.Point(30, 200);
+            this.btnRed.Size = new System.Drawing.Size(90, 32);
+            this.btnRed.Click += new System.EventHandler(this.btnRed_Click);
+            this.btnGreen.Text = "Green";
+            this.btnGreen.Name = "btnGreen";
+            this.btnGreen.Location = new System.Drawing.Point(130, 200);
+            this.btnGreen.Size = new System.Drawing.Size(90, 32);
+            this.btnGreen.Click += new System.EventHandler(this.btnGreen_Click);
+            this.btnBlue.Text = "Blue";
+            this.btnBlue.Name = "btnBlue";
+            this.btnBlue.Location = new System.Drawing.Point(230, 200);
+            this.btnBlue.Size = new System.Drawing.Size(90, 32);
+            this.btnBlue.Click += new System.EventHandler(this.btnBlue_Click);
+            this.btnReset.Text = "Reset";
+            this.btnReset.Name = "btnReset";
+            this.btnReset.Location = new System.Drawing.Point(330, 200);
+            this.btnReset.Size = new System.Drawing.Size(90, 32);
+            this.btnReset.Click += new System.EventHandler(this.btnReset_Click);
+            this.btnExitApp.Text = "Exit System";
+            this.btnExitApp.Name = "btnExitApp";
+            this.btnExitApp.Location = new System.Drawing.Point(360, 260);
+            this.btnExitApp.Size = new System.Drawing.Size(110, 32);
+            this.btnExitApp.Click += new System.EventHandler(this.btnExitApp_Click);
+            this.menuStrip1.Items.AddRange(new System.Windows.Forms.ToolStripItem[] { this.mnuGarage, this.mnuHelp });
+            this.menuStrip1.Name = "menuStrip1";
+            this.mnuGarage.Name = "mnuGarage";
+            this.mnuGarage.Text = "&Garage";
+            this.mnuGarage.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] { this.mnuSpots, this.mnuCalc, this.mnuLogout, this.mnuExit });
+            this.mnuSpots.Name = "mnuSpots";
+            this.mnuSpots.Text = "Parking Spots";
+            this.mnuSpots.Click += new System.EventHandler(this.mnuSpots_Click);
+            this.mnuCalc.Name = "mnuCalc";
+            this.mnuCalc.Text = "Subscription Calculator";
+            this.mnuCalc.Click += new System.EventHandler(this.mnuCalc_Click);
+            this.mnuLogout.Name = "mnuLogout";
+            this.mnuLogout.Text = "Logout";
+            this.mnuLogout.Click += new System.EventHandler(this.mnuLogout_Click);
+            this.mnuExit.Name = "mnuExit";
+            this.mnuExit.Text = "Exit";
+            this.mnuExit.Click += new System.EventHandler(this.mnuExit_Click);
+            this.mnuHelp.Name = "mnuHelp";
+            this.mnuHelp.Text = "&Help";
+            this.mnuHelp.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] { this.mnuAbout });
+            this.mnuAbout.Name = "mnuAbout";
+            this.mnuAbout.Text = "About";
+            this.mnuAbout.Click += new System.EventHandler(this.mnuAbout_Click);
+            this.statusStrip1.Items.AddRange(new System.Windows.Forms.ToolStripItem[] { this.lblStatus });
+            this.statusStrip1.Name = "statusStrip1";
+            this.lblStatus.Name = "lblStatus";
+            this.ClientSize = new System.Drawing.Size(500, 330);
+            this.Controls.Add(this.lblWelcome);
+            this.Controls.Add(this.lblSubTitle);
+            this.Controls.Add(this.btnOpenSpots);
+            this.Controls.Add(this.btnOpenCalc);
+            this.Controls.Add(this.btnRed);
+            this.Controls.Add(this.btnGreen);
+            this.Controls.Add(this.btnBlue);
+            this.Controls.Add(this.btnReset);
+            this.Controls.Add(this.btnExitApp);
+            this.Controls.Add(this.statusStrip1);
+            this.Controls.Add(this.menuStrip1);
+            this.MainMenuStrip = this.menuStrip1;
+            this.Name = "FormMain";
+            this.Text = "Smart Garage System - Dashboard";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
+            this.FormClosed += new System.Windows.Forms.FormClosedEventHandler(this.FormMain_FormClosed);
+            this.ResumeLayout(false);
+            this.PerformLayout();
+        }
+
+        #endregion
+
+        private System.Windows.Forms.Label lblWelcome;
+        private System.Windows.Forms.Label lblSubTitle;
+        private System.Windows.Forms.Button btnOpenSpots;
+        private System.Windows.Forms.Button btnOpenCalc;
+        private System.Windows.Forms.Button btnRed;
+        private System.Windows.Forms.Button btnGreen;
+        private System.Windows.Forms.Button btnBlue;
+        private System.Windows.Forms.Button btnReset;
+        private System.Windows.Forms.Button btnExitApp;
+        private System.Windows.Forms.MenuStrip menuStrip1;
+        private System.Windows.Forms.ToolStripMenuItem mnuGarage;
+        private System.Windows.Forms.ToolStripMenuItem mnuSpots;
+        private System.Windows.Forms.ToolStripMenuItem mnuCalc;
+        private System.Windows.Forms.ToolStripMenuItem mnuLogout;
+        private System.Windows.Forms.ToolStripMenuItem mnuExit;
+        private System.Windows.Forms.ToolStripMenuItem mnuHelp;
+        private System.Windows.Forms.ToolStripMenuItem mnuAbout;
+        private System.Windows.Forms.StatusStrip statusStrip1;
+        private System.Windows.Forms.ToolStripStatusLabel lblStatus;
+    }
+}
