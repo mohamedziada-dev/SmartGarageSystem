@@ -36,6 +36,7 @@
             this.mnuAbout = new System.Windows.Forms.ToolStripMenuItem();
             this.statusStrip1 = new System.Windows.Forms.StatusStrip();
             this.lblStatus = new System.Windows.Forms.ToolStripStatusLabel();
+            this.panelMain = new System.Windows.Forms.Panel();
             this.SuspendLayout();
             this.lblWelcome.AutoSize = true;
             this.lblWelcome.Text = "Welcome";
@@ -109,22 +110,32 @@
             this.statusStrip1.Name = "statusStrip1";
             this.lblStatus.Name = "lblStatus";
             this.ClientSize = new System.Drawing.Size(500, 330);
-            this.Controls.Add(this.lblWelcome);
-            this.Controls.Add(this.lblSubTitle);
-            this.Controls.Add(this.btnOpenSpots);
-            this.Controls.Add(this.btnOpenCalc);
-            this.Controls.Add(this.btnRed);
-            this.Controls.Add(this.btnGreen);
-            this.Controls.Add(this.btnBlue);
-            this.Controls.Add(this.btnReset);
-            this.Controls.Add(this.btnExitApp);
-            this.Controls.Add(this.statusStrip1);
-            this.Controls.Add(this.menuStrip1);
+            this.panelMain.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.panelMain.Controls.Add(this.lblWelcome);
+            this.panelMain.Controls.Add(this.lblSubTitle);
+            this.panelMain.Controls.Add(this.btnOpenSpots);
+            this.panelMain.Controls.Add(this.btnOpenCalc);
+            this.panelMain.Controls.Add(this.btnRed);
+            this.panelMain.Controls.Add(this.btnGreen);
+            this.panelMain.Controls.Add(this.btnBlue);
+            this.panelMain.Controls.Add(this.btnReset);
+            this.panelMain.Controls.Add(this.btnExitApp);
+            this.panelMain.Controls.Add(this.statusStrip1);
+            this.panelMain.Controls.Add(this.menuStrip1);
+            this.panelMain.Location = new System.Drawing.Point(0, 0);
+            this.panelMain.Name = "panelMain";
+            this.panelMain.Size = new System.Drawing.Size(500, 330);
+            this.panelMain.TabIndex = 0;
+            this.Controls.Add(this.panelMain);
             this.MainMenuStrip = this.menuStrip1;
             this.Name = "FormMain";
             this.Text = "Smart Garage System - Dashboard";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.FormClosed += new System.Windows.Forms.FormClosedEventHandler(this.FormMain_FormClosed);
+            this.Load += new System.EventHandler(this.FormMain_Load);
+            this.Resize += new System.EventHandler(this.FormMain_Resize);
+            this.panelMain.ResumeLayout(false);
+            this.panelMain.PerformLayout();
             this.ResumeLayout(false);
             this.PerformLayout();
         }
@@ -150,5 +161,6 @@
         private System.Windows.Forms.ToolStripMenuItem mnuAbout;
         private System.Windows.Forms.StatusStrip statusStrip1;
         private System.Windows.Forms.ToolStripStatusLabel lblStatus;
+        public System.Windows.Forms.Panel panelMain;
     }
 }

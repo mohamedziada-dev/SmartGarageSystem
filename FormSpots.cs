@@ -20,8 +20,15 @@ namespace SmartGarageSystem
             InitializeComponent();
         }
 
+        public void CenterPanel()
+        {
+            panelMain.Left = (this.ClientSize.Width - panelMain.Width) / 2;
+            panelMain.Top = (this.ClientSize.Height - panelMain.Height) / 2;
+        }
+
         private void FormSpots_Load(object sender, EventArgs e)
         {
+            CenterPanel();
             for (int i = 0; i < spotNames.Length; i++)
             {
                 occupied[i] = DateTime.Today;
@@ -62,6 +69,11 @@ namespace SmartGarageSystem
 
             cboSpot.SelectedIndex = 0;
             RefreshGrid();
+        }
+
+        private void FormSpots_Resize(object sender, EventArgs e)
+        {
+            CenterPanel();
         }
 
         // the grid can be sorted, so we find the spot by its name

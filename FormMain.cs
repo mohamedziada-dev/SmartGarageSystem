@@ -14,6 +14,22 @@ namespace SmartGarageSystem
                            + DateTime.Today.ToString("dd/MM/yyyy");
         }
 
+        public void CenterPanel()
+        {
+            panelMain.Left = (this.ClientSize.Width - panelMain.Width) / 2;
+            panelMain.Top = (this.ClientSize.Height - panelMain.Height) / 2;
+        }
+
+        private void FormMain_Load(object sender, EventArgs e)
+        {
+            CenterPanel();
+        }
+
+        private void FormMain_Resize(object sender, EventArgs e)
+        {
+            CenterPanel();
+        }
+
         private void OpenSpots()
         {
             lblStatus.Text = "Opened Parking Spots Manager";

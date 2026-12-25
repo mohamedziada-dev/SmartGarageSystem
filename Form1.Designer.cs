@@ -24,52 +24,101 @@
             this.txtPass = new System.Windows.Forms.TextBox();
             this.btnLogin = new System.Windows.Forms.Button();
             this.lblAttempts = new System.Windows.Forms.Label();
+            this.panel1 = new System.Windows.Forms.Panel();
+            this.panel1.SuspendLayout();
             this.SuspendLayout();
+            // 
+            // lblTitle
+            // 
             this.lblTitle.AutoSize = true;
-            this.lblTitle.Text = "Smart Garage System";
             this.lblTitle.Font = new System.Drawing.Font("Segoe UI", 14F, System.Drawing.FontStyle.Bold);
             this.lblTitle.ForeColor = System.Drawing.Color.DarkBlue;
+            this.lblTitle.Location = new System.Drawing.Point(109, 42);
             this.lblTitle.Name = "lblTitle";
-            this.lblTitle.Location = new System.Drawing.Point(100, 20);
+            this.lblTitle.Size = new System.Drawing.Size(257, 32);
+            this.lblTitle.TabIndex = 0;
+            this.lblTitle.Text = "Smart Garage System";
+            // 
+            // lblUser
+            // 
             this.lblUser.AutoSize = true;
-            this.lblUser.Text = "Username:";
+            this.lblUser.Location = new System.Drawing.Point(59, 95);
             this.lblUser.Name = "lblUser";
-            this.lblUser.Location = new System.Drawing.Point(50, 73);
+            this.lblUser.Size = new System.Drawing.Size(73, 16);
+            this.lblUser.TabIndex = 1;
+            this.lblUser.Text = "Username:";
+            // 
+            // txtUser
+            // 
+            this.txtUser.Location = new System.Drawing.Point(159, 92);
             this.txtUser.Name = "txtUser";
-            this.txtUser.Location = new System.Drawing.Point(150, 70);
-            this.txtUser.Size = new System.Drawing.Size(200, 23);
+            this.txtUser.Size = new System.Drawing.Size(200, 22);
+            this.txtUser.TabIndex = 2;
+            // 
+            // lblPass
+            // 
             this.lblPass.AutoSize = true;
-            this.lblPass.Text = "Password:";
+            this.lblPass.Location = new System.Drawing.Point(59, 135);
             this.lblPass.Name = "lblPass";
-            this.lblPass.Location = new System.Drawing.Point(50, 113);
-            this.txtPass.PasswordChar = '*';
+            this.lblPass.Size = new System.Drawing.Size(70, 16);
+            this.lblPass.TabIndex = 3;
+            this.lblPass.Text = "Password:";
+            // 
+            // txtPass
+            // 
+            this.txtPass.Location = new System.Drawing.Point(159, 132);
             this.txtPass.Name = "txtPass";
-            this.txtPass.Location = new System.Drawing.Point(150, 110);
-            this.txtPass.Size = new System.Drawing.Size(200, 23);
-            this.btnLogin.Text = "Login";
+            this.txtPass.PasswordChar = '*';
+            this.txtPass.Size = new System.Drawing.Size(200, 22);
+            this.txtPass.TabIndex = 4;
+            // 
+            // btnLogin
+            // 
+            this.btnLogin.Location = new System.Drawing.Point(169, 172);
             this.btnLogin.Name = "btnLogin";
-            this.btnLogin.Location = new System.Drawing.Point(160, 150);
             this.btnLogin.Size = new System.Drawing.Size(100, 32);
+            this.btnLogin.TabIndex = 5;
+            this.btnLogin.Text = "Login";
             this.btnLogin.Click += new System.EventHandler(this.btnLogin_Click);
+            // 
+            // lblAttempts
+            // 
             this.lblAttempts.AutoSize = true;
-            this.lblAttempts.Text = "";
             this.lblAttempts.ForeColor = System.Drawing.Color.Red;
+            this.lblAttempts.Location = new System.Drawing.Point(159, 222);
             this.lblAttempts.Name = "lblAttempts";
-            this.lblAttempts.Location = new System.Drawing.Point(150, 200);
-            this.ClientSize = new System.Drawing.Size(420, 250);
-            this.Controls.Add(this.lblTitle);
-            this.Controls.Add(this.lblUser);
-            this.Controls.Add(this.txtUser);
-            this.Controls.Add(this.lblPass);
-            this.Controls.Add(this.txtPass);
-            this.Controls.Add(this.btnLogin);
-            this.Controls.Add(this.lblAttempts);
+            this.lblAttempts.Size = new System.Drawing.Size(0, 16);
+            this.lblAttempts.TabIndex = 6;
+            // 
+            // panel1
+            // 
+            this.panel1.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.panel1.Controls.Add(this.txtUser);
+            this.panel1.Controls.Add(this.lblTitle);
+            this.panel1.Controls.Add(this.lblAttempts);
+            this.panel1.Controls.Add(this.lblUser);
+            this.panel1.Controls.Add(this.btnLogin);
+            this.panel1.Controls.Add(this.txtPass);
+            this.panel1.Controls.Add(this.lblPass);
+            this.panel1.Location = new System.Drawing.Point(12, 12);
+            this.panel1.Name = "panel1";
+            this.panel1.Size = new System.Drawing.Size(455, 338);
+            this.panel1.TabIndex = 7;
+            // 
+            // Form1
+            // 
+            this.ClientSize = new System.Drawing.Size(479, 362);
+            this.Controls.Add(this.panel1);
             this.Name = "Form1";
-            this.Text = "Smart Garage - Login";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
+            this.Text = "Smart Garage - Login";
             this.FormClosed += new System.Windows.Forms.FormClosedEventHandler(this.Form1_FormClosed);
+            this.Load += new System.EventHandler(this.Form1_Load);
+            this.Resize += new System.EventHandler(this.Form1_Resize);
+            this.panel1.ResumeLayout(false);
+            this.panel1.PerformLayout();
             this.ResumeLayout(false);
-            this.PerformLayout();
+
         }
 
         #endregion
@@ -81,5 +130,6 @@
         private System.Windows.Forms.TextBox txtPass;
         private System.Windows.Forms.Button btnLogin;
         private System.Windows.Forms.Label lblAttempts;
+        public System.Windows.Forms.Panel panel1;
     }
 }

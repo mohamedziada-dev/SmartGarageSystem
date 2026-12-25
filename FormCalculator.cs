@@ -11,9 +11,21 @@ namespace SmartGarageSystem
             InitializeComponent();
         }
 
+        public void CenterPanel()
+        {
+            panel1.Left = (this.ClientSize.Width - panel1.Width) / 2;
+            panel1.Top = (this.ClientSize.Height - panel1.Height) / 2;
+        }
+
         private void FormCalculator_Load(object sender, EventArgs e)
         {
+            CenterPanel();
             dtpStart.Value = DateTime.Today;
+        }
+
+        private void FormCalculator_Resize(object sender, EventArgs e)
+        {
+            CenterPanel();
         }
 
         private void btnCalc_Click(object sender, EventArgs e)
@@ -72,6 +84,11 @@ namespace SmartGarageSystem
         private void btnBack_Click(object sender, EventArgs e)
         {
             this.Close();
+        }
+
+        private void panel1_Resize(object sender, EventArgs e)
+        {
+           
         }
     }
 }

@@ -12,7 +12,11 @@ namespace SmartGarageSystem
         {
             InitializeComponent();
         }
-
+        public void CenterPanel()
+        {
+            panel1.Left = (this.ClientSize.Width - panel1.Width) / 2;
+            panel1.Top = (this.ClientSize.Height - panel1.Height) / 2;
+        }
         private void btnLogin_Click(object sender, EventArgs e)
         {
             string user = txtUser.Text.Trim().ToLower();
@@ -45,6 +49,16 @@ namespace SmartGarageSystem
         private void Form1_FormClosed(object sender, FormClosedEventArgs e)
         {
             Application.Exit();
+        }
+
+        private void Form1_Load(object sender, EventArgs e)
+        {
+            CenterPanel();
+        }
+
+        private void Form1_Resize(object sender, EventArgs e)
+        {
+            CenterPanel();
         }
     }
 }
