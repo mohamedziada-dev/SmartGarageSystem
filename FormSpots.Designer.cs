@@ -27,12 +27,7 @@
             this.txtPlate = new System.Windows.Forms.TextBox();
             this.lblPhone = new System.Windows.Forms.Label();
             this.mtbPhone = new System.Windows.Forms.MaskedTextBox();
-            this.lblDateOccupied = new System.Windows.Forms.Label();
-            this.dtpOccupied = new System.Windows.Forms.DateTimePicker();
-            this.lblDateAvailable = new System.Windows.Forms.Label();
-            this.dtpAvailable = new System.Windows.Forms.DateTimePicker();
-            this.lblPrice = new System.Windows.Forms.Label();
-            this.nudPrice = new System.Windows.Forms.NumericUpDown();
+            this.btnCalculator = new System.Windows.Forms.Button();
             this.btnBook = new System.Windows.Forms.Button();
             this.btnUpdate = new System.Windows.Forms.Button();
             this.btnLeave = new System.Windows.Forms.Button();
@@ -43,7 +38,6 @@
             this.btnClose = new System.Windows.Forms.Button();
             this.errorProvider1 = new System.Windows.Forms.ErrorProvider(this.components);
             this.panelMain = new System.Windows.Forms.Panel();
-            ((System.ComponentModel.ISupportInitialize)(this.nudPrice)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.dgvSpots)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.errorProvider1)).BeginInit();
             this.panelMain.SuspendLayout();
@@ -127,74 +121,20 @@
             this.mtbPhone.Size = new System.Drawing.Size(165, 22);
             this.mtbPhone.TabIndex = 8;
             // 
-            // lblDateOccupied
+            // btnCalculator
             // 
-            this.lblDateOccupied.AutoSize = true;
-            this.lblDateOccupied.Location = new System.Drawing.Point(25, 110);
-            this.lblDateOccupied.Name = "lblDateOccupied";
-            this.lblDateOccupied.Size = new System.Drawing.Size(100, 16);
-            this.lblDateOccupied.TabIndex = 9;
-            this.lblDateOccupied.Text = "Date Occupied:";
-            // 
-            // dtpOccupied
-            // 
-            this.dtpOccupied.CustomFormat = "dd/MM/yyyy";
-            this.dtpOccupied.Format = System.Windows.Forms.DateTimePickerFormat.Custom;
-            this.dtpOccupied.Location = new System.Drawing.Point(25, 130);
-            this.dtpOccupied.Name = "dtpOccupied";
-            this.dtpOccupied.Size = new System.Drawing.Size(130, 22);
-            this.dtpOccupied.TabIndex = 10;
-            // 
-            // lblDateAvailable
-            // 
-            this.lblDateAvailable.AutoSize = true;
-            this.lblDateAvailable.Location = new System.Drawing.Point(180, 110);
-            this.lblDateAvailable.Name = "lblDateAvailable";
-            this.lblDateAvailable.Size = new System.Drawing.Size(99, 16);
-            this.lblDateAvailable.TabIndex = 11;
-            this.lblDateAvailable.Text = "Date Available:";
-            // 
-            // dtpAvailable
-            // 
-            this.dtpAvailable.CustomFormat = "dd/MM/yyyy";
-            this.dtpAvailable.Format = System.Windows.Forms.DateTimePickerFormat.Custom;
-            this.dtpAvailable.Location = new System.Drawing.Point(180, 130);
-            this.dtpAvailable.Name = "dtpAvailable";
-            this.dtpAvailable.Size = new System.Drawing.Size(130, 22);
-            this.dtpAvailable.TabIndex = 12;
-            // 
-            // lblPrice
-            // 
-            this.lblPrice.AutoSize = true;
-            this.lblPrice.Location = new System.Drawing.Point(335, 110);
-            this.lblPrice.Name = "lblPrice";
-            this.lblPrice.Size = new System.Drawing.Size(80, 16);
-            this.lblPrice.TabIndex = 13;
-            this.lblPrice.Text = "Price (EGP):";
-            // 
-            // nudPrice
-            // 
-            this.nudPrice.DecimalPlaces = 2;
-            this.nudPrice.Increment = new decimal(new int[] {
-            10,
-            0,
-            0,
-            0});
-            this.nudPrice.Location = new System.Drawing.Point(335, 130);
-            this.nudPrice.Maximum = new decimal(new int[] {
-            100000,
-            0,
-            0,
-            0});
-            this.nudPrice.Name = "nudPrice";
-            this.nudPrice.Size = new System.Drawing.Size(115, 22);
-            this.nudPrice.TabIndex = 14;
+            this.btnCalculator.Location = new System.Drawing.Point(25, 115);
+            this.btnCalculator.Name = "btnCalculator";
+            this.btnCalculator.Size = new System.Drawing.Size(161, 37);
+            this.btnCalculator.TabIndex = 14;
+            this.btnCalculator.Text = "price && services";
+            this.btnCalculator.Click += new System.EventHandler(this.btnCalculator_Click);
             // 
             // btnBook
             // 
             this.btnBook.Location = new System.Drawing.Point(25, 170);
             this.btnBook.Name = "btnBook";
-            this.btnBook.Size = new System.Drawing.Size(95, 32);
+            this.btnBook.Size = new System.Drawing.Size(99, 32);
             this.btnBook.TabIndex = 15;
             this.btnBook.Text = "Book Spot";
             this.btnBook.Click += new System.EventHandler(this.btnBook_Click);
@@ -203,16 +143,16 @@
             // 
             this.btnUpdate.Location = new System.Drawing.Point(130, 170);
             this.btnUpdate.Name = "btnUpdate";
-            this.btnUpdate.Size = new System.Drawing.Size(85, 32);
+            this.btnUpdate.Size = new System.Drawing.Size(109, 32);
             this.btnUpdate.TabIndex = 16;
             this.btnUpdate.Text = "Update";
             this.btnUpdate.Click += new System.EventHandler(this.btnUpdate_Click);
             // 
             // btnLeave
             // 
-            this.btnLeave.Location = new System.Drawing.Point(225, 170);
+            this.btnLeave.Location = new System.Drawing.Point(245, 170);
             this.btnLeave.Name = "btnLeave";
-            this.btnLeave.Size = new System.Drawing.Size(95, 32);
+            this.btnLeave.Size = new System.Drawing.Size(118, 32);
             this.btnLeave.TabIndex = 17;
             this.btnLeave.Text = "Empty Spot";
             this.btnLeave.Click += new System.EventHandler(this.btnLeave_Click);
@@ -280,12 +220,7 @@
             this.panelMain.Controls.Add(this.txtPlate);
             this.panelMain.Controls.Add(this.lblPhone);
             this.panelMain.Controls.Add(this.mtbPhone);
-            this.panelMain.Controls.Add(this.lblDateOccupied);
-            this.panelMain.Controls.Add(this.dtpOccupied);
-            this.panelMain.Controls.Add(this.lblDateAvailable);
-            this.panelMain.Controls.Add(this.dtpAvailable);
-            this.panelMain.Controls.Add(this.lblPrice);
-            this.panelMain.Controls.Add(this.nudPrice);
+            this.panelMain.Controls.Add(this.btnCalculator);
             this.panelMain.Controls.Add(this.btnBook);
             this.panelMain.Controls.Add(this.btnUpdate);
             this.panelMain.Controls.Add(this.btnLeave);
@@ -308,7 +243,6 @@
             this.Text = "Smart Garage - Parking Spots Manager";
             this.Load += new System.EventHandler(this.FormSpots_Load);
             this.Resize += new System.EventHandler(this.FormSpots_Resize);
-            ((System.ComponentModel.ISupportInitialize)(this.nudPrice)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.dgvSpots)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.errorProvider1)).EndInit();
             this.panelMain.ResumeLayout(false);
@@ -328,12 +262,7 @@
         private System.Windows.Forms.TextBox txtPlate;
         private System.Windows.Forms.Label lblPhone;
         private System.Windows.Forms.MaskedTextBox mtbPhone;
-        private System.Windows.Forms.Label lblDateOccupied;
-        private System.Windows.Forms.DateTimePicker dtpOccupied;
-        private System.Windows.Forms.Label lblDateAvailable;
-        private System.Windows.Forms.DateTimePicker dtpAvailable;
-        private System.Windows.Forms.Label lblPrice;
-        private System.Windows.Forms.NumericUpDown nudPrice;
+        private System.Windows.Forms.Button btnCalculator;
         private System.Windows.Forms.Button btnBook;
         private System.Windows.Forms.Button btnUpdate;
         private System.Windows.Forms.Button btnLeave;

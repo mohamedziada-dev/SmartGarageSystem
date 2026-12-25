@@ -20,7 +20,6 @@
             this.lblWelcome = new System.Windows.Forms.Label();
             this.lblSubTitle = new System.Windows.Forms.Label();
             this.btnOpenSpots = new System.Windows.Forms.Button();
-            this.btnOpenCalc = new System.Windows.Forms.Button();
             this.btnRed = new System.Windows.Forms.Button();
             this.btnGreen = new System.Windows.Forms.Button();
             this.btnBlue = new System.Windows.Forms.Button();
@@ -34,11 +33,11 @@
             this.mnuExit = new System.Windows.Forms.ToolStripMenuItem();
             this.mnuHelp = new System.Windows.Forms.ToolStripMenuItem();
             this.mnuAbout = new System.Windows.Forms.ToolStripMenuItem();
+            this.aboutToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.whtsappToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.statusStrip1 = new System.Windows.Forms.StatusStrip();
             this.lblStatus = new System.Windows.Forms.ToolStripStatusLabel();
             this.panelMain = new System.Windows.Forms.Panel();
-            this.aboutToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.whtsappToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.menuStrip1.SuspendLayout();
             this.statusStrip1.SuspendLayout();
             this.panelMain.SuspendLayout();
@@ -72,15 +71,6 @@
             this.btnOpenSpots.TabIndex = 2;
             this.btnOpenSpots.Text = "Manage Parking Spots";
             this.btnOpenSpots.Click += new System.EventHandler(this.btnOpenSpots_Click);
-            // 
-            // btnOpenCalc
-            // 
-            this.btnOpenCalc.Location = new System.Drawing.Point(260, 115);
-            this.btnOpenCalc.Name = "btnOpenCalc";
-            this.btnOpenCalc.Size = new System.Drawing.Size(200, 55);
-            this.btnOpenCalc.TabIndex = 3;
-            this.btnOpenCalc.Text = "Subscription Calculator";
-            this.btnOpenCalc.Click += new System.EventHandler(this.btnOpenCalc_Click);
             // 
             // btnRed
             // 
@@ -193,6 +183,20 @@
             this.mnuAbout.Text = "About";
             this.mnuAbout.Click += new System.EventHandler(this.mnuAbout_Click);
             // 
+            // aboutToolStripMenuItem
+            // 
+            this.aboutToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.whtsappToolStripMenuItem});
+            this.aboutToolStripMenuItem.Name = "aboutToolStripMenuItem";
+            this.aboutToolStripMenuItem.Size = new System.Drawing.Size(64, 24);
+            this.aboutToolStripMenuItem.Text = "About";
+            // 
+            // whtsappToolStripMenuItem
+            // 
+            this.whtsappToolStripMenuItem.Name = "whtsappToolStripMenuItem";
+            this.whtsappToolStripMenuItem.Size = new System.Drawing.Size(151, 26);
+            this.whtsappToolStripMenuItem.Text = "Whtsapp";
+            // 
             // statusStrip1
             // 
             this.statusStrip1.ImageScalingSize = new System.Drawing.Size(20, 20);
@@ -214,7 +218,6 @@
             this.panelMain.Controls.Add(this.lblWelcome);
             this.panelMain.Controls.Add(this.lblSubTitle);
             this.panelMain.Controls.Add(this.btnOpenSpots);
-            this.panelMain.Controls.Add(this.btnOpenCalc);
             this.panelMain.Controls.Add(this.btnRed);
             this.panelMain.Controls.Add(this.btnGreen);
             this.panelMain.Controls.Add(this.btnBlue);
@@ -226,20 +229,6 @@
             this.panelMain.Name = "panelMain";
             this.panelMain.Size = new System.Drawing.Size(500, 330);
             this.panelMain.TabIndex = 0;
-            // 
-            // aboutToolStripMenuItem
-            // 
-            this.aboutToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.whtsappToolStripMenuItem});
-            this.aboutToolStripMenuItem.Name = "aboutToolStripMenuItem";
-            this.aboutToolStripMenuItem.Size = new System.Drawing.Size(64, 24);
-            this.aboutToolStripMenuItem.Text = "About";
-            // 
-            // whtsappToolStripMenuItem
-            // 
-            this.whtsappToolStripMenuItem.Name = "whtsappToolStripMenuItem";
-            this.whtsappToolStripMenuItem.Size = new System.Drawing.Size(224, 26);
-            this.whtsappToolStripMenuItem.Text = "Whtsapp";
             // 
             // FormMain
             // 
@@ -267,7 +256,6 @@
         private System.Windows.Forms.Label lblWelcome;
         private System.Windows.Forms.Label lblSubTitle;
         private System.Windows.Forms.Button btnOpenSpots;
-        private System.Windows.Forms.Button btnOpenCalc;
         private System.Windows.Forms.Button btnRed;
         private System.Windows.Forms.Button btnGreen;
         private System.Windows.Forms.Button btnBlue;

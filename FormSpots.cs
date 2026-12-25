@@ -87,7 +87,7 @@ namespace SmartGarageSystem
 
             return 0;
         }
-
+        
         private void RefreshGrid()
         {
             foreach (DataGridViewRow r in dgvSpots.Rows)
@@ -136,9 +136,6 @@ namespace SmartGarageSystem
             txtDriver.Text = drivers[i];
             txtPlate.Text = plates[i];
             mtbPhone.Text = phones[i];
-            dtpOccupied.Value = occupied[i];
-            dtpAvailable.Value = available[i];
-            nudPrice.Value = prices[i];
         }
 
         private void dgvSpots_CellClick(object sender,
@@ -179,12 +176,6 @@ namespace SmartGarageSystem
                 ok = false;
             }
 
-            if (dtpAvailable.Value.Date < dtpOccupied.Value.Date)
-            {
-                errorProvider1.SetError(dtpAvailable, "Cannot be earlier than Date Occupied");
-                ok = false;
-            }
-
             return ok;
         }
 
@@ -193,9 +184,6 @@ namespace SmartGarageSystem
             drivers[i] = txtDriver.Text.Trim();
             plates[i] = txtPlate.Text.Trim();
             phones[i] = mtbPhone.Text;
-            occupied[i] = dtpOccupied.Value.Date;
-            available[i] = dtpAvailable.Value.Date;
-            prices[i] = nudPrice.Value;
             RefreshGrid();
         }
 
@@ -204,9 +192,12 @@ namespace SmartGarageSystem
             txtDriver.Clear();
             txtPlate.Clear();
             mtbPhone.Text = "";
-            dtpOccupied.Value = DateTime.Today;
-            dtpAvailable.Value = DateTime.Today;
-            nudPrice.Value = 0;
+        }
+
+        private void btnCalculator_Click(object sender, EventArgs e)
+        {
+            FormCalculator calc = new FormCalculator();
+            calc.ShowDialog(this);
         }
 
         private void btnBook_Click(object sender, EventArgs e)

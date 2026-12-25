@@ -54,11 +54,6 @@ namespace SmartGarageSystem
             OpenSpots();
         }
 
-        private void btnOpenCalc_Click(object sender, EventArgs e)
-        {
-            OpenCalculator();
-        }
-
         private void mnuCalc_Click(object sender, EventArgs e)
         {
             OpenCalculator();
@@ -66,17 +61,17 @@ namespace SmartGarageSystem
 
         private void btnRed_Click(object sender, EventArgs e)
         {
-            this.BackColor = Color.LightCoral;
+            this.BackColor = Color.Red;
         }
 
         private void btnGreen_Click(object sender, EventArgs e)
         {
-            this.BackColor = Color.LightGreen;
+            this.BackColor = Color.Green;
         }
 
         private void btnBlue_Click(object sender, EventArgs e)
         {
-            this.BackColor = Color.LightSkyBlue;
+            this.BackColor = Color.Blue;
         }
 
         private void btnReset_Click(object sender, EventArgs e)

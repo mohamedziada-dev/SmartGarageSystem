@@ -6,7 +6,7 @@ namespace SmartGarageSystem
 {
     public partial class Form1 : Form
     {
-        int attempts = 3;   // field
+        int attempts = 4;   // field
 
         public Form1()
         {
@@ -22,7 +22,7 @@ namespace SmartGarageSystem
             string user = txtUser.Text.Trim().ToLower();
             string pass = txtPass.Text;
 
-            if (user == "CEO" && pass == "1234")
+            if (user == "admin" && pass == "1234")
             {
                 MessageBox.Show("Login successful!", "Welcome",
                     MessageBoxButtons.OK, MessageBoxIcon.Information);
