@@ -43,116 +43,233 @@
             this.btnClose = new System.Windows.Forms.Button();
             this.errorProvider1 = new System.Windows.Forms.ErrorProvider(this.components);
             this.panelMain = new System.Windows.Forms.Panel();
+            ((System.ComponentModel.ISupportInitialize)(this.nudPrice)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvSpots)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.errorProvider1)).BeginInit();
+            this.panelMain.SuspendLayout();
             this.SuspendLayout();
+            // 
+            // lblTitle
+            // 
             this.lblTitle.AutoSize = true;
-            this.lblTitle.Text = "Parking Spots and Live Availability";
             this.lblTitle.Font = new System.Drawing.Font("Segoe UI", 13F, System.Drawing.FontStyle.Bold);
             this.lblTitle.ForeColor = System.Drawing.Color.DarkBlue;
-            this.lblTitle.Name = "lblTitle";
             this.lblTitle.Location = new System.Drawing.Point(25, 15);
+            this.lblTitle.Name = "lblTitle";
+            this.lblTitle.Size = new System.Drawing.Size(370, 30);
+            this.lblTitle.TabIndex = 0;
+            this.lblTitle.Text = "Parking Spots and Live Availability";
+            // 
+            // lblSpot
+            // 
             this.lblSpot.AutoSize = true;
-            this.lblSpot.Text = "Spot:";
-            this.lblSpot.Name = "lblSpot";
             this.lblSpot.Location = new System.Drawing.Point(25, 55);
+            this.lblSpot.Name = "lblSpot";
+            this.lblSpot.Size = new System.Drawing.Size(38, 16);
+            this.lblSpot.TabIndex = 1;
+            this.lblSpot.Text = "Spot:";
+            // 
+            // cboSpot
+            // 
             this.cboSpot.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.cboSpot.Name = "cboSpot";
             this.cboSpot.Location = new System.Drawing.Point(25, 75);
-            this.cboSpot.Size = new System.Drawing.Size(85, 23);
+            this.cboSpot.Name = "cboSpot";
+            this.cboSpot.Size = new System.Drawing.Size(85, 24);
+            this.cboSpot.TabIndex = 2;
             this.cboSpot.SelectedIndexChanged += new System.EventHandler(this.cboSpot_SelectedIndexChanged);
+            // 
+            // lblDriver
+            // 
             this.lblDriver.AutoSize = true;
-            this.lblDriver.Text = "Driver Name:";
-            this.lblDriver.Name = "lblDriver";
             this.lblDriver.Location = new System.Drawing.Point(135, 55);
-            this.txtDriver.Name = "txtDriver";
+            this.lblDriver.Name = "lblDriver";
+            this.lblDriver.Size = new System.Drawing.Size(86, 16);
+            this.lblDriver.TabIndex = 3;
+            this.lblDriver.Text = "Driver Name:";
+            // 
+            // txtDriver
+            // 
             this.txtDriver.Location = new System.Drawing.Point(135, 75);
-            this.txtDriver.Size = new System.Drawing.Size(175, 23);
+            this.txtDriver.Name = "txtDriver";
+            this.txtDriver.Size = new System.Drawing.Size(175, 22);
+            this.txtDriver.TabIndex = 4;
+            // 
+            // lblPlate
+            // 
             this.lblPlate.AutoSize = true;
-            this.lblPlate.Text = "Car Plate:";
-            this.lblPlate.Name = "lblPlate";
             this.lblPlate.Location = new System.Drawing.Point(335, 55);
-            this.txtPlate.Name = "txtPlate";
+            this.lblPlate.Name = "lblPlate";
+            this.lblPlate.Size = new System.Drawing.Size(65, 16);
+            this.lblPlate.TabIndex = 5;
+            this.lblPlate.Text = "Car Plate:";
+            // 
+            // txtPlate
+            // 
             this.txtPlate.Location = new System.Drawing.Point(335, 75);
-            this.txtPlate.Size = new System.Drawing.Size(145, 23);
+            this.txtPlate.Name = "txtPlate";
+            this.txtPlate.Size = new System.Drawing.Size(145, 22);
+            this.txtPlate.TabIndex = 6;
+            // 
+            // lblPhone
+            // 
             this.lblPhone.AutoSize = true;
-            this.lblPhone.Text = "Phone Number:";
-            this.lblPhone.Name = "lblPhone";
             this.lblPhone.Location = new System.Drawing.Point(505, 55);
+            this.lblPhone.Name = "lblPhone";
+            this.lblPhone.Size = new System.Drawing.Size(100, 16);
+            this.lblPhone.TabIndex = 7;
+            this.lblPhone.Text = "Phone Number:";
+            // 
+            // mtbPhone
+            // 
+            this.mtbPhone.Location = new System.Drawing.Point(505, 75);
             this.mtbPhone.Mask = "00000000000";
             this.mtbPhone.Name = "mtbPhone";
-            this.mtbPhone.Location = new System.Drawing.Point(505, 75);
-            this.mtbPhone.Size = new System.Drawing.Size(165, 23);
+            this.mtbPhone.Size = new System.Drawing.Size(165, 22);
+            this.mtbPhone.TabIndex = 8;
+            // 
+            // lblDateOccupied
+            // 
             this.lblDateOccupied.AutoSize = true;
-            this.lblDateOccupied.Text = "Date Occupied:";
-            this.lblDateOccupied.Name = "lblDateOccupied";
             this.lblDateOccupied.Location = new System.Drawing.Point(25, 110);
-            this.dtpOccupied.Format = System.Windows.Forms.DateTimePickerFormat.Custom;
+            this.lblDateOccupied.Name = "lblDateOccupied";
+            this.lblDateOccupied.Size = new System.Drawing.Size(100, 16);
+            this.lblDateOccupied.TabIndex = 9;
+            this.lblDateOccupied.Text = "Date Occupied:";
+            // 
+            // dtpOccupied
+            // 
             this.dtpOccupied.CustomFormat = "dd/MM/yyyy";
-            this.dtpOccupied.Name = "dtpOccupied";
+            this.dtpOccupied.Format = System.Windows.Forms.DateTimePickerFormat.Custom;
             this.dtpOccupied.Location = new System.Drawing.Point(25, 130);
-            this.dtpOccupied.Size = new System.Drawing.Size(130, 23);
+            this.dtpOccupied.Name = "dtpOccupied";
+            this.dtpOccupied.Size = new System.Drawing.Size(130, 22);
+            this.dtpOccupied.TabIndex = 10;
+            // 
+            // lblDateAvailable
+            // 
             this.lblDateAvailable.AutoSize = true;
-            this.lblDateAvailable.Text = "Date Available:";
-            this.lblDateAvailable.Name = "lblDateAvailable";
             this.lblDateAvailable.Location = new System.Drawing.Point(180, 110);
-            this.dtpAvailable.Format = System.Windows.Forms.DateTimePickerFormat.Custom;
+            this.lblDateAvailable.Name = "lblDateAvailable";
+            this.lblDateAvailable.Size = new System.Drawing.Size(99, 16);
+            this.lblDateAvailable.TabIndex = 11;
+            this.lblDateAvailable.Text = "Date Available:";
+            // 
+            // dtpAvailable
+            // 
             this.dtpAvailable.CustomFormat = "dd/MM/yyyy";
-            this.dtpAvailable.Name = "dtpAvailable";
+            this.dtpAvailable.Format = System.Windows.Forms.DateTimePickerFormat.Custom;
             this.dtpAvailable.Location = new System.Drawing.Point(180, 130);
-            this.dtpAvailable.Size = new System.Drawing.Size(130, 23);
+            this.dtpAvailable.Name = "dtpAvailable";
+            this.dtpAvailable.Size = new System.Drawing.Size(130, 22);
+            this.dtpAvailable.TabIndex = 12;
+            // 
+            // lblPrice
+            // 
             this.lblPrice.AutoSize = true;
-            this.lblPrice.Text = "Price (EGP):";
-            this.lblPrice.Name = "lblPrice";
             this.lblPrice.Location = new System.Drawing.Point(335, 110);
-            this.nudPrice.Maximum = new decimal(new int[] {100000, 0, 0, 0});
-            this.nudPrice.Minimum = new decimal(new int[] {0, 0, 0, 0});
-            this.nudPrice.Value = new decimal(new int[] {0, 0, 0, 0});
+            this.lblPrice.Name = "lblPrice";
+            this.lblPrice.Size = new System.Drawing.Size(80, 16);
+            this.lblPrice.TabIndex = 13;
+            this.lblPrice.Text = "Price (EGP):";
+            // 
+            // nudPrice
+            // 
             this.nudPrice.DecimalPlaces = 2;
-            this.nudPrice.Increment = new decimal(new int[] {10, 0, 0, 0});
-            this.nudPrice.Name = "nudPrice";
+            this.nudPrice.Increment = new decimal(new int[] {
+            10,
+            0,
+            0,
+            0});
             this.nudPrice.Location = new System.Drawing.Point(335, 130);
-            this.nudPrice.Size = new System.Drawing.Size(115, 23);
-            this.btnBook.Text = "Book Spot";
-            this.btnBook.Name = "btnBook";
+            this.nudPrice.Maximum = new decimal(new int[] {
+            100000,
+            0,
+            0,
+            0});
+            this.nudPrice.Name = "nudPrice";
+            this.nudPrice.Size = new System.Drawing.Size(115, 22);
+            this.nudPrice.TabIndex = 14;
+            // 
+            // btnBook
+            // 
             this.btnBook.Location = new System.Drawing.Point(25, 170);
+            this.btnBook.Name = "btnBook";
             this.btnBook.Size = new System.Drawing.Size(95, 32);
+            this.btnBook.TabIndex = 15;
+            this.btnBook.Text = "Book Spot";
             this.btnBook.Click += new System.EventHandler(this.btnBook_Click);
-            this.btnUpdate.Text = "Update";
-            this.btnUpdate.Name = "btnUpdate";
+            // 
+            // btnUpdate
+            // 
             this.btnUpdate.Location = new System.Drawing.Point(130, 170);
+            this.btnUpdate.Name = "btnUpdate";
             this.btnUpdate.Size = new System.Drawing.Size(85, 32);
+            this.btnUpdate.TabIndex = 16;
+            this.btnUpdate.Text = "Update";
             this.btnUpdate.Click += new System.EventHandler(this.btnUpdate_Click);
-            this.btnLeave.Text = "Empty Spot";
-            this.btnLeave.Name = "btnLeave";
+            // 
+            // btnLeave
+            // 
             this.btnLeave.Location = new System.Drawing.Point(225, 170);
+            this.btnLeave.Name = "btnLeave";
             this.btnLeave.Size = new System.Drawing.Size(95, 32);
+            this.btnLeave.TabIndex = 17;
+            this.btnLeave.Text = "Empty Spot";
             this.btnLeave.Click += new System.EventHandler(this.btnLeave_Click);
-            this.txtSearch.Name = "txtSearch";
+            // 
+            // txtSearch
+            // 
             this.txtSearch.Location = new System.Drawing.Point(500, 175);
-            this.txtSearch.Size = new System.Drawing.Size(165, 23);
-            this.btnFind.Text = "Find";
-            this.btnFind.Name = "btnFind";
+            this.txtSearch.Name = "txtSearch";
+            this.txtSearch.Size = new System.Drawing.Size(165, 22);
+            this.txtSearch.TabIndex = 18;
+            // 
+            // btnFind
+            // 
             this.btnFind.Location = new System.Drawing.Point(680, 170);
+            this.btnFind.Name = "btnFind";
             this.btnFind.Size = new System.Drawing.Size(80, 32);
+            this.btnFind.TabIndex = 19;
+            this.btnFind.Text = "Find";
             this.btnFind.Click += new System.EventHandler(this.btnFind_Click);
-            this.dgvSpots.MultiSelect = false;
+            // 
+            // dgvSpots
+            // 
             this.dgvSpots.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
-            this.dgvSpots.Name = "dgvSpots";
+            this.dgvSpots.ColumnHeadersHeight = 29;
             this.dgvSpots.Location = new System.Drawing.Point(25, 215);
+            this.dgvSpots.MultiSelect = false;
+            this.dgvSpots.Name = "dgvSpots";
+            this.dgvSpots.RowHeadersWidth = 51;
             this.dgvSpots.Size = new System.Drawing.Size(750, 240);
+            this.dgvSpots.TabIndex = 20;
             this.dgvSpots.CellClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvSpots_CellClick);
+            // 
+            // lblInfo
+            // 
             this.lblInfo.AutoSize = true;
-            this.lblInfo.Text = "";
             this.lblInfo.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
             this.lblInfo.ForeColor = System.Drawing.Color.DarkGreen;
-            this.lblInfo.Name = "lblInfo";
             this.lblInfo.Location = new System.Drawing.Point(25, 480);
-            this.btnClose.Text = "Back";
-            this.btnClose.Name = "btnClose";
+            this.lblInfo.Name = "lblInfo";
+            this.lblInfo.Size = new System.Drawing.Size(0, 23);
+            this.lblInfo.TabIndex = 21;
+            // 
+            // btnClose
+            // 
             this.btnClose.Location = new System.Drawing.Point(690, 473);
+            this.btnClose.Name = "btnClose";
             this.btnClose.Size = new System.Drawing.Size(85, 32);
+            this.btnClose.TabIndex = 22;
+            this.btnClose.Text = "Back";
             this.btnClose.Click += new System.EventHandler(this.btnClose_Click);
+            // 
+            // errorProvider1
+            // 
             this.errorProvider1.ContainerControl = this;
-            this.ClientSize = new System.Drawing.Size(800, 520);
+            // 
+            // panelMain
+            // 
             this.panelMain.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.panelMain.Controls.Add(this.lblTitle);
             this.panelMain.Controls.Add(this.lblSpot);
@@ -181,16 +298,23 @@
             this.panelMain.Name = "panelMain";
             this.panelMain.Size = new System.Drawing.Size(800, 520);
             this.panelMain.TabIndex = 0;
+            // 
+            // FormSpots
+            // 
+            this.ClientSize = new System.Drawing.Size(800, 520);
             this.Controls.Add(this.panelMain);
             this.Name = "FormSpots";
-            this.Text = "Smart Garage - Parking Spots Manager";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
+            this.Text = "Smart Garage - Parking Spots Manager";
             this.Load += new System.EventHandler(this.FormSpots_Load);
             this.Resize += new System.EventHandler(this.FormSpots_Resize);
+            ((System.ComponentModel.ISupportInitialize)(this.nudPrice)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvSpots)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.errorProvider1)).EndInit();
             this.panelMain.ResumeLayout(false);
             this.panelMain.PerformLayout();
             this.ResumeLayout(false);
-            this.PerformLayout();
+
         }
 
         #endregion
