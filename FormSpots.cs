@@ -289,5 +289,10 @@ namespace SmartGarageSystem
         {
             this.Close();
         }
+
+        private void panelMain_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
     }
 }
