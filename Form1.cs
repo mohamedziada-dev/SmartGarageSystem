@@ -22,7 +22,7 @@ namespace SmartGarageSystem
             string user = txtUser.Text.Trim().ToLower();
             string pass = txtPass.Text;
 
-            if (user == "admin" && pass == "1234")
+            if (user == "admin" && pass == "1020")
             {
                 MessageBox.Show("Login successful!", "Welcome",
                     MessageBoxButtons.OK, MessageBoxIcon.Information);
@@ -59,6 +59,11 @@ namespace SmartGarageSystem
         private void Form1_Resize(object sender, EventArgs e)
         {
             CenterPanel();
+        }
+
+        private void panel1_Paint(object sender, PaintEventArgs e)
+        {
+
         }
     }
 }
